@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Silver Sing</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <h1 class="logo">Silver Sing</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h2>Excelência que se destaca em cada detalhe</h2>
+    <p>Soluções sofisticadas para quem busca qualidade e inovação.</p>
+    <div class="buttons">
+      <a href="#portfolio" class="btn">Ver Trabalhos</a>
+      <a href="#contato" class="btn-outline">Fale Conosco</a>
+    </div>
+  </div>
+</section>
+
+<section id="sobre" class="section">
+  <h2>Sobre a Silver Sing</h2>
+  <p>
+    A Silver Sing é uma empresa dedicada a entregar soluções com alto padrão de qualidade,
+    unindo inovação, elegância e excelência em cada projeto.
+  </p>
+
+  <div class="grid">
+    <div>
+      <h3>Missão</h3>
+      <p>Entregar soluções que superem expectativas.</p>
+    </div>
+    <div>
+      <h3>Visão</h3>
+      <p>Ser referência em qualidade e inovação.</p>
+    </div>
+    <div>
+      <h3>Valores</h3>
+      <p>Ética, excelência e compromisso.</p>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" class="section dark">
+  <h2>Portfólio</h2>
+  <div class="portfolio">
+    <div class="card">Projeto 1</div>
+    <div class="card">Projeto 2</div>
+    <div class="card">Projeto 3</div>
+  </div>
+</section>
+
+<section id="servicos" class="section">
+  <h2>Serviços</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Consultoria</h3>
+      <p>Soluções estratégicas personalizadas.</p>
+    </div>
+    <div class="card">
+      <h3>Desenvolvimento</h3>
+      <p>Projetos modernos e eficientes.</p>
+    </div>
+    <div class="card">
+      <h3>Gestão</h3>
+      <p>Otimização de processos e resultados.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="section dark">
+  <h2>Contato</h2>
+
+  <form>
+    <input type="text" placeholder="Nome" required>
+    <input type="email" placeholder="E-mail" required>
+    <textarea placeholder="Mensagem" required></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+
+  <div class="info">
+    <p>Email: contato@silversing.com</p>
+    <p>Telefone: (11) 99999-9999</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Silver Sing - Todos os direitos reservados</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
